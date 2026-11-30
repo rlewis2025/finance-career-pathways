@@ -1,0 +1,106 @@
+{
+  "program": "finance",
+  "programName": "Undergraduate Finance",
+  "source": "MRE Entry-Level Roles & Skills Intelligence (27 October 2026)",
+  "sourceURL": "https://docs.google.com/document/d/1lJOsqR8vA87h49KnvtLWwyQbdhiqRd_2/edit",
+  "planAnchor": "job-search-plan",
+  "planSelect": "financePlanTarget",
+  "roles": [
+    {
+      "id": "finance-1",
+      "title": "FP&A / Corporate Finance Intern",
+      "codes": "[J01]",
+      "hard": "Excel modeling; budgets; forecasts; management reporting; Tableau or Power Query desirable.",
+      "soft": "Accuracy; curiosity; turning data into recommendations.",
+      "evidence": "Show driver-based forecast, variance bridge and two actions management should take.",
+      "eligibility": "Finance/accounting courses; Excel exposure; SQL/Python often a plus rather than universal.",
+      "stage": "internship",
+      "builderKey": "corporate",
+      "planValue": "path-corporate"
+    },
+    {
+      "id": "finance-2",
+      "title": "Finance Management Summer Analyst",
+      "codes": "[J02]",
+      "hard": "Excel pivots/functions; financial planning; reporting and data quality.",
+      "soft": "Collaboration; leadership; structured communication.",
+      "evidence": "Explain an allocation or forecasting decision and show a finance dashboard.",
+      "eligibility": "Sample Bank of America posting prefers about 3.2 GPA and aligned graduation date; requirements vary.",
+      "stage": "internship",
+      "builderKey": "corporate",
+      "planValue": "path-corporate"
+    },
+    {
+      "id": "finance-3",
+      "title": "Corporate / Commercial Banking Analyst Intern",
+      "codes": "[J03]",
+      "hard": "Financial-statement spreads; cash flow; credit ratios; sector research.",
+      "soft": "Client listening; concise writing; relationship skills.",
+      "evidence": "Build borrower credit memo with strengths, downside scenario and loan questions.",
+      "eligibility": "Strong finance fundamentals; Citi sample preferred about 3.3 GPA; work eligibility check.",
+      "stage": "internship",
+      "builderKey": "credit",
+      "planValue": "path-credit"
+    },
+    {
+      "id": "finance-4",
+      "title": "Enterprise Credit / Risk Analyst Intern",
+      "codes": "[J04]",
+      "hard": "Excel; borrower analysis; financial risk; portfolio monitoring.",
+      "soft": "Judgment; diligence; professional skepticism.",
+      "evidence": "Defend a lending recommendation under a stressed EBITDA scenario.",
+      "eligibility": "Finance/economics/quantitative preparation; BofA sample has selective GPA preference.",
+      "stage": "internship",
+      "builderKey": "credit",
+      "planValue": "path-credit"
+    },
+    {
+      "id": "finance-5",
+      "title": "Finance Rotational Analyst / FP&A Analyst",
+      "codes": "[J05]",
+      "hard": "Advanced Excel; planning; reporting; Power BI/Tableau/SQL useful; responsible AI.",
+      "soft": "Business acumen; learning agility; stakeholder influence.",
+      "evidence": "Bring one reporting improvement with quantified time, cost or decision impact.",
+      "eligibility": "Wells Fargo 2027 program lists broad experience equivalence and specific graduation, location and authorization criteria.",
+      "stage": "full-time",
+      "builderKey": "corporate",
+      "planValue": "path-corporate"
+    },
+    {
+      "id": "finance-6",
+      "title": "Investment Banking Analyst",
+      "codes": "[J06]",
+      "hard": "Valuation; 3-statement modeling; comps; pitch materials; transaction diligence.",
+      "soft": "Stamina; executive communication; attention to detail.",
+      "evidence": "Walk through DCF, comparable valuations and a live industry thesis without notes.",
+      "eligibility": "Competitive selective pathway; BofA sample prefers strong GPA and financial-analysis exposure.",
+      "stage": "full-time",
+      "builderKey": "banking",
+      "planValue": "path-banking"
+    },
+    {
+      "id": "finance-7",
+      "title": "CFO / Treasury Finance Management Analyst",
+      "codes": "[J07]",
+      "hard": "Management accounting; liquidity and treasury basics; Excel; data literacy.",
+      "soft": "Cross-functional communication; executive presentation.",
+      "evidence": "Present working-capital tradeoff and quantify impact on liquidity.",
+      "eligibility": "Bank of America rotational program: degree/timing and location conditions by posting.",
+      "stage": "full-time",
+      "builderKey": "corporate",
+      "planValue": "path-corporate"
+    },
+    {
+      "id": "finance-8",
+      "title": "Corporate Finance Foundational Analyst",
+      "codes": "[J08]",
+      "hard": "Budgeting; financial statement analysis; Excel; PowerPoint.",
+      "soft": "Motivation; initiative; concise business explanation.",
+      "evidence": "Prepare financial analysis with 3 crisp executive-slide conclusions.",
+      "eligibility": "LPL 2027 sample: bachelor timeline, 3.3 minimum GPA, office location and sponsorship restrictions.",
+      "stage": "full-time",
+      "builderKey": "corporate",
+      "planValue": "path-corporate"
+    }
+  ]
+}
