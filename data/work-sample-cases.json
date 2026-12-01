@@ -1,0 +1,231 @@
+{
+  "program": "finance",
+  "status": "All cases and KPI records are illustrative, fictional and not live employer data",
+  "reviewed": "2026-11-30",
+  "cases": {
+    "finance-1": {
+      "problem": "Fictional case: Retail division missing margin goals.",
+      "deliverable": "Forecast and variance bridge with CFO recommendation",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Revenue variance",
+          "unit": "%",
+          "direction": "down",
+          "target": 5,
+          "start": 18
+        },
+        {
+          "name": "Operating margin",
+          "unit": "%",
+          "direction": "up",
+          "target": 20,
+          "start": 13
+        },
+        {
+          "name": "Forecast error",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        }
+      ]
+    },
+    "finance-2": {
+      "problem": "Fictional case: Finance team allocating limited resources.",
+      "deliverable": "Budget allocation model and executive dashboard",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Budget deviation",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Forecast accuracy",
+          "unit": "%",
+          "direction": "up",
+          "target": 95,
+          "start": 72
+        },
+        {
+          "name": "Variance closure",
+          "unit": "%",
+          "direction": "down",
+          "target": 5,
+          "start": 18
+        }
+      ]
+    },
+    "finance-3": {
+      "problem": "Fictional case: Commercial borrower cash-flow risk.",
+      "deliverable": "Borrower credit memo and downside scenario",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Debt service coverage",
+          "unit": "ratio",
+          "direction": "up",
+          "target": 1.5,
+          "start": 1.1
+        },
+        {
+          "name": "Liquidity runway",
+          "unit": "months",
+          "direction": "up",
+          "target": 9,
+          "start": 3
+        },
+        {
+          "name": "Credit exceptions",
+          "unit": "count",
+          "direction": "down",
+          "target": 0,
+          "start": 10
+        }
+      ]
+    },
+    "finance-4": {
+      "problem": "Fictional case: Loan portfolio under credit stress.",
+      "deliverable": "Credit risk scenario and monitoring scorecard",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Delinquency rate",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        },
+        {
+          "name": "Portfolio coverage",
+          "unit": "ratio",
+          "direction": "up",
+          "target": 1.5,
+          "start": 1.1
+        },
+        {
+          "name": "Risk exposure",
+          "unit": "%",
+          "direction": "down",
+          "target": 12,
+          "start": 27
+        }
+      ]
+    },
+    "finance-5": {
+      "problem": "Fictional case: Recurring FP&A reporting inaccuracies.",
+      "deliverable": "Rolling forecast and reporting improvement case",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Forecast error",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        },
+        {
+          "name": "Reporting cycle",
+          "unit": "days",
+          "direction": "down",
+          "target": 5,
+          "start": 13
+        },
+        {
+          "name": "Variance closure",
+          "unit": "%",
+          "direction": "down",
+          "target": 5,
+          "start": 18
+        }
+      ]
+    },
+    "finance-6": {
+      "problem": "Fictional case: Potential acquisition with uncertain valuation.",
+      "deliverable": "Three-statement DCF, comparables and investment thesis",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Revenue growth",
+          "unit": "%",
+          "direction": "up",
+          "target": 12,
+          "start": 5
+        },
+        {
+          "name": "EBITDA margin",
+          "unit": "%",
+          "direction": "up",
+          "target": 20,
+          "start": 13
+        },
+        {
+          "name": "Valuation sensitivity",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        }
+      ]
+    },
+    "finance-7": {
+      "problem": "Fictional case: Funding costs and cash timing gaps.",
+      "deliverable": "Working-capital model and treasury recommendation",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Cash conversion cycle",
+          "unit": "%",
+          "direction": "up",
+          "target": 20,
+          "start": 8
+        },
+        {
+          "name": "Liquidity runway",
+          "unit": "months",
+          "direction": "up",
+          "target": 9,
+          "start": 3
+        },
+        {
+          "name": "Forecast error",
+          "unit": "%",
+          "direction": "down",
+          "target": 4,
+          "start": 15
+        }
+      ]
+    },
+    "finance-8": {
+      "problem": "Fictional case: Executive performance review with unclear priorities.",
+      "deliverable": "Financial summary and three-slide CFO decision brief",
+      "interview": "Which assumption would you challenge first, how would you verify your conclusion, and which stakeholder would own the next action?",
+      "metrics": [
+        {
+          "name": "Operating margin",
+          "unit": "%",
+          "direction": "up",
+          "target": 20,
+          "start": 13
+        },
+        {
+          "name": "Budget deviation",
+          "unit": "%",
+          "direction": "up",
+          "target": 90,
+          "start": 55
+        },
+        {
+          "name": "Cash generation",
+          "unit": "USD thousands",
+          "direction": "up",
+          "target": 500,
+          "start": 260
+        }
+      ]
+    }
+  }
+}
