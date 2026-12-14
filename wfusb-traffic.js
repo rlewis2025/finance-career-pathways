@@ -57,6 +57,17 @@
   sectionView();
   window.addEventListener('hashchange', sectionView);
   window.addEventListener('popstate', sectionView);
+  // Capture section changes made with the History API (no hashchange event).
+  ['pushState', 'replaceState'].forEach(function (method) {
+    var original = window.history[method];
+    if (typeof original !== 'function') return;
+    window.history[method] = function () {
+      var result = original.apply(this, arguments);
+      sectionView();
+      return result;
+    };
+  });
+
 
   // Track selected sections, outbound resource links, and pre-defined tool controls.
   // Never record form values or visitor-supplied text.
